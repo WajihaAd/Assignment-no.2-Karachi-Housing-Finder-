@@ -1,0 +1,17 @@
+==================================================
+        ASSIGNMENT SUBMISSION
+==================================================
+
+Student Name   : Wajiha Adnan
+Student ID     : [ENTER YOUR STUDENT ID HERE]
+
+--------------------------------------------------
+
+Project Title  : Karachi Housing Finder
+
+Technologies   : Python, Pandas, NumPy, SQLite,
+                 Streamlit, Matplotlib, Seaborn
+
+GitHub Repo    : https://github.com/WajihaAd/Assignment-no.2-Karachi-Housing-Finder-
+
+==================================================
